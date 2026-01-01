@@ -1,0 +1,8 @@
+
+{
+  "name": "GlobalSync - Dynamic World Clock",
+  "description": "A high-end, real-time world clock application featuring glassmorphism design and dynamic day/night visuals. No external API required.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
